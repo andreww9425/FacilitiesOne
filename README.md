@@ -1,5 +1,5 @@
 # FacilitiesOne
-Facilities Management Compliance Made Easy
+FacilitiesOne is an easy to use app for Facilities Directors, Safety Officers, and anyone in compliance. The goal of FacilitiesOne is to make a Facilities Management team's life a little easier.
 
 # Privacy Policy for FacilitiesOne
 
